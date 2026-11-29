@@ -1,0 +1,16 @@
+/* Bootstrapの見た目に、少しだけ手を加える */
+body {
+  font-family: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+
+/* BMIの数字を大きく表示する */
+.bmi-value {
+  margin-bottom: 8px;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* ボタンを押しやすくする(パディングは上下 左右の順で指定) */
+button {
+  padding: 8px 28px;
+}
